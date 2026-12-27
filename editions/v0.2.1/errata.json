@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25422548",
+  "concept_doi": "10.5281/zenodo.25421921",
+  "base_archive_sha256": "9900ddecd7f7ffa14ae7abdae0d2be4ea931921f88be793a24b6938aaa8d724e",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 5,
+      "unit": "005L02",
+      "start": 11,
+      "end": 12,
+      "before": "亦",
+      "after": "名",
+      "decision": "採用",
+      "reason": "余後斜下轉折，接明顯口框，非亦下點。",
+      "source_image_sha256": "37269fa507c221188e146478bcbad03a6249200d9e45b5c87bbf986ab230cab2",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054556/v4/CBUL/CBUL-10151/CBUL-10151-00004.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1767,
+        674,
+        2027,
+        3042
+      ],
+      "bbox_image_sha256": "37269fa507c221188e146478bcbad03a6249200d9e45b5c87bbf986ab230cab2"
+    }
+  ]
+}
